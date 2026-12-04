@@ -1,0 +1,12 @@
+streamlit
+langchain
+langchain-core
+langchain-community
+langchain-classic
+langchain-groq
+langchain-chroma
+chromadb
+fastembed
+rank-bm25
+flashrank
+python-dotenv
