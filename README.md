@@ -32,6 +32,5 @@ cd enterprise-rbac-rag
 python -m venv venv
 venv\Scripts\activate
 pip install -r requirements.txt
-# Add GROQ_API_KEY=your_key to a .env file
 python ingest.py
 streamlit run app.py
